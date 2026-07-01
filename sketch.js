@@ -5,7 +5,7 @@ let charactor = [];
 let currentIndex = 0; 
 let button;
 function setup() {
-  createCanvas(400, 400);
+  createCanvas(800, 800);
   rectMode(CENTER);
   imageMode(CENTER)
 //   初期設定
